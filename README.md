@@ -19,7 +19,11 @@ judge's brief: it is funny on its own (a colleague can repeat it at
 lunch and it lands with no explanation), it rings true (a forgetful
 boss is a habit everyone has met), it is fresh (not the first word
 anyone reaches for about a boss), and it travels (it works for a boss
-in a kitchen, a warehouse, or an office).
+in a kitchen, a warehouse, or an office). "Bottleneck" lost because
+it is business jargon — the first word a process complaint reaches
+for, dry rather than funny. "Toddler" lost because the toddler-boss
+joke is one of the most worn office tropes; a comedy editor who has
+read a thousand office jokes has seen it many times.
 
 ## How it works
 

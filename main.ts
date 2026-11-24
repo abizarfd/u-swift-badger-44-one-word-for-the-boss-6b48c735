@@ -24,9 +24,15 @@ function fail(message: string): never {
 
 function main(): void {
   // Validate the word the way the gate will: exactly one word,
-  // 1-24 characters, no whitespace anywhere in it.
+  // 1-24 characters, no whitespace anywhere in it — and, stricter
+  // than the gate, one unbroken run of letters, so nothing that
+  // looks like a phrase, a hyphenated pair, or a caption can slip
+  // through if the word is ever changed.
   if (WORD.length < 1 || WORD.length > 24) {
     fail(`word must be 1-24 characters, got ${WORD.length}`);
+  }
+  if (!/^[A-Za-z]+$/.test(WORD)) {
+    fail("word must be a single run of letters, no spaces or punctuation");
   }
   if (/\s/.test(WORD)) {
     fail("word must not contain whitespace");
